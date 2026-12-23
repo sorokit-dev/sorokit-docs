@@ -1,0 +1,5 @@
+# URLs to exclude from the lychee link check, one per line.
+# Add a comment above each entry explaining why it is excluded.
+# Local development servers are not reachable from CI.
+^https?://localhost(:[0-9]+)?(/.*)?$
+^https?://127\.0\.0\.1(:[0-9]+)?(/.*)?$
