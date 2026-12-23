@@ -21,3 +21,8 @@ Sorokit is in early development (0.x). This page says plainly what works today a
 ## Reporting problems
 
 Open an issue in [sorokit-core](https://github.com/sorokit-dev/sorokit-core/issues) or [sorokit-ui](https://github.com/sorokit-dev/sorokit-ui/issues). Report security problems privately, as described in each repository's `SECURITY.md`.
+
+## Changelogs and roadmaps
+
+- [sorokit-core changelog](https://github.com/sorokit-dev/sorokit-core/blob/main/CHANGELOG.md) and [roadmap](https://github.com/sorokit-dev/sorokit-core/blob/main/ROADMAP.md)
+- [sorokit-ui changelog](https://github.com/sorokit-dev/sorokit-ui/blob/main/CHANGELOG.md) and [roadmap](https://github.com/sorokit-dev/sorokit-ui/blob/main/ROADMAP.md)
