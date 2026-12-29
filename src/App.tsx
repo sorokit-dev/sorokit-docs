@@ -32,6 +32,18 @@ export default function App() {
 
   return (
     <div className="layout">
+      <a
+        className="skip-link"
+        href="#main-content"
+        onClick={(event) => {
+          // Hash routing owns the URL hash, so move focus directly instead
+          // of letting the anchor change the hash (which would reset the page).
+          event.preventDefault();
+          document.getElementById("main-content")?.focus();
+        }}
+      >
+        Skip to content
+      </a>
       <aside className="sidebar">
         <a className="brand" href="#/">
           Sorokit <span>docs</span>
@@ -39,7 +51,7 @@ export default function App() {
         <nav aria-label="Documentation">
           {sections.map((section) => (
             <div key={section} className="nav-section">
-              <h2>{section}</h2>
+              <p className="nav-section-title">{section}</p>
               <ul>
                 {pages
                   .filter((p) => p.section === section)
@@ -62,7 +74,7 @@ export default function App() {
           <a href="https://github.com/sorokit-dev/sorokit-ui">sorokit-ui</a>
         </div>
       </aside>
-      <main className="content">
+      <main className="content" id="main-content" tabIndex={-1}>
         <article className="prose">
           <ReactMarkdown remarkPlugins={[remarkGfm]}>{page.body}</ReactMarkdown>
         </article>

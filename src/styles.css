@@ -38,6 +38,30 @@ a {
   color: var(--accent);
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10;
+  padding: 10px 16px;
+  background: var(--bg);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.skip-link:focus-visible {
+  left: 12px;
+  top: 12px;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+a:focus-visible,
+main:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .layout {
   display: grid;
   grid-template-columns: 260px minmax(0, 1fr);
@@ -69,7 +93,7 @@ a {
   font-weight: 500;
 }
 
-.nav-section h2 {
+.nav-section-title {
   margin: 20px 0 6px;
   font-size: 0.75rem;
   letter-spacing: 0.06em;
